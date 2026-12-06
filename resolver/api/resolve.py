@@ -3,7 +3,7 @@ from urllib.parse import urlparse, parse_qs
 import yt_dlp
 
 CHANNELS = {
-    "astroawani": "https://www.dailymotion.com/video/x8dbnq6",
+    "astroawani": "https://www.youtube.com/watch?v=mkVyNaGee8A",
 }
 
 

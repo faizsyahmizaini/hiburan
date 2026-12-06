@@ -26,6 +26,6 @@ https://bloomberg.com/media-manifest/streams/asia.m3u8
 #EXTINF:-1,CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 #EXTINF:-1,DW
-https://api.dani-dev.co.za/v1/stream/mytv/live/dw
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/FreemediaMY/FreemediaMY/main/assets/freewatch/logos/local/Berita_RTM.png",Berita RTM / RTM World
 https://d25tgymtnqzu8s.cloudfront.net/smil:berita/index.m3u8?id=1
